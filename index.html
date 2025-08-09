@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Mister Technology" />
+    <link rel="stylesheet" href="style/main.css" />
+    <link rel="icon" href="" />
+    <link rel="stylesheet" href="asset/icon/css/all.min.css" /> 
+    <link rel="stylesheet" href="style/font.css" />
+    <title>PNG UOT</title>
+</head>
+<body id="home">
+    <script src="asset/icon/js/all.min.js"></script>
+    <header>
+        <div class="logo-head">
+            <img src="asset/media/pic/uot-logo.png" alt="unitech-logo.png" class="uot-logo"/>
+            <div class="heading">
+                <h1>PNG UOT TSCF Students in Campus</h1>
+                <p class="shadow-text"><q>Students Reaching Out to Students</q></p>
+            </div>
+            <img src="asset/media/pic/png-tscf-logo.jpg" alt="png-tscf-logo.png" class="PNGTSCFlogo"/>
+        </div>
+    </header>
+    <nav class="navbar">
+        <div class="covering" id="cover"></div>
+        <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+        </div>
+        <ul class="nav-list" id="navLinks">
+            <li class="close" id="closeBtn">&times;</li>
+            <li><a href="#" class="navlinks">Home</a></li>
+            <li><a href="page/about.html" class="navlinks">About</a></li>
+            <li><a href="page/program.html" class="navlinks">Program Updates</a></li>
+            <li><a href="page/news.html" class="navlinks">News and Announcements</a></li>
+            <li><a href="#" class="navlinks">Members</a></li>
+        </ul>
+        <script>
+            const hamburger = document.querySelector('.hamburger');
+            const navLinks = document.querySelector('.nav-list');
+            const closeBtn = document.querySelector('.close');
+            const cover = document.querySelector('.covering');
+
+
+            hamburger.addEventListener ('click', ()=>{
+                navLinks.classList.toggle("active");
+                cover.classList.toggle("active");
+            });
+            closeBtn.addEventListener ('click', ()=> {
+                navLinks.classList.remove('active');
+                cover.classList.remove('active')
+            });
+
+        </script>
+    </nav>
+    <main>
+        <div class="hero">
+            <div class="hero-left">
+                <h2>Students Reaching Out For Christ in PNG UOT</h2>
+                <p class="space">Tertiary Students Christian Fellowship (TSCF) at the University of Technology (Unitech) is a vibrant, student-led Christian community dedicated to helping students grow in faith, develop godly character, and impact campus and society for Christ. As part of a nationwide movement, we aim to be a light on campus—building unity among believers and reaching out with the love of Jesus Christ.</p>
+            </div>
+            <div class="hero-right">
+                <form class="contact-form">
+                    <h6>Reach Out to Us</h6>
+                    <div class="form-element">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your name" />
+                    </div>
+                    <div class="form-element">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email" />
+                    </div>
+                    <div class="form-element">
+                        <label for="msg">Message:</label>
+                        <textarea></textarea>
+                    </div>
+                    <div class="form-element">
+                        <input type="submit" value="Lets Connect" onclick="popupMsg()"/>
+                    </div>
+                    <!--<div class="covering-box">
+                        <div class="center-box">
+                        <h3>Message Sent</h3>
+                        <p>Your message is pending to be examined.</p>
+                        <a href="#">Home</a>
+                    </div>-->
+                    </div>
+                    <script src="script/"></script>
+                </form>
+            </div>
+        </div>
+        <div class="section full">
+            <div class="cover">
+                <h2 class="subsection center">About Us</h2>
+            <p>Tertiary Students Christian Fellowship (TSCF) Unitech is a dynamic, Christ-centered community of students passionate about growing in faith and making a difference. We exist to support, equip, and empower students to live for Jesus both on campus and in everyday life. Whether you're curious about Christianity or looking to deepen your walk with God, TSCF is a place where you’ll find genuine fellowship, encouragement, and purpose. Together, we seek to know Christ and make Him known — in our university, in our relationships, and in the world.</p>
+            <div class="container">
+                <div class="card">
+                    <h3>Executives</h3>
+                    <i class="fa fa-address-card icon sm"></i>
+                    <p>Find out more about the stretegic minds that God has placed in his ministry to make sure it is running despite acedemic burdens and hardships</p>
+                    <br />
+                    <br />
+                    <a href="page/about.html#executiveOutput" class="btn">Read more</a>
+                </div>
+                <div class="card">
+                    <h3>Mission and Aim</h3>
+                    <i class="fa fa-bullseye icon sm"></i>
+                    <p>Want to know what PNG UOT TSCF stands for? Find out about our aims and vision operating in the campus.</p>
+                    <br />
+                    <br />
+                    <a href="page/about.html#missionVission" class="btn">Read more</a>
+                    <p></p>
+                </div>
+                <div class="card">
+                    <h3>Program Updates</h3>
+                    <i class="fa fa-calendar-week icon sm"></i>
+                    <p>Find out more about the programs and activities that will take place this semester</p>
+                    <br />
+                    <br />
+                    <a href="page/program.html#programs" class="btn">Read more</a>
+                </div>
+            </div>
+        </div>
+        </div>
+        <div class="section" id="testimonies">
+            <div class="testimonials">
+                <div class="top">
+                    <h2 class="subsection">Testimonies</h2>
+                    <p>TSCF strive to help bring deliverance and spiritual freedom to students in and around the school campus. TSCF has touched many students and changed many lives over the course of the years.</p>
+                </div>
+                <div class="bottom">
+                    <div class="form-container">
+                        <form action="" method="post" class="contact-form">
+                            <h6>Upload your testimonials...</h6>
+                            <div class="form-element">
+                                <label for="name">Name:</label>
+                                <input type="text" name="name" id="name" required placeholder="Enter your name:" />
+                            </div>
+                            <div class="form-element">
+                                <label for="name">Membership ID:</label>
+                                <input type="text" name="id" id="id" required placeholder="Enter your Member ID:" />
+                            </div>
+                            <div class="form-element">
+                                <label for="name">Message:</label>
+                                <textarea name="message" id="message"></textarea>
+                            </div>
+                            <div id="status" class="form-element">
+                                <!-- Status as a student -->
+                                 <label for="year">Year:</label>
+                                 <select name="year" id="year" required>
+                                    <option value="Default" ></option>
+                                    <option value="first-year">First Year</option>
+                                    <option value="second-year">Second Year</option>
+                                    <option value="third-year">Third Year</option>
+                                    <option value="fourth-year">Fourth Year</option>
+                                    <option value="postgrads">Post Graduates</option>
+                                 </select>
+                                 <!-- Other status -->
+                                  <label for="other">Other:</label>
+                                  <select name="other" id="other">
+                                    <option value="default"></option>
+                                    <option value="School-rep">School Rep</option>
+                                    <option value="SRC">SRC Executive</option>
+                                    <option value="member">TSCF Member</option>
+                                    <option value="staff">UOT Staff</option>
+                                    <option value="executive">TSCF Executives</option>
+                                  </select>
+                            </div>
+                            <div class="form-element">
+                                <!-- School and year -->
+                            </div>
+                            <div class="form-element">
+                                <input type="submit" value="Share your testimony" />
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="testimony-output" id="testmoniesOutput">
+
+            </div>
+            <script>
+                fetch('database/testimonials.json')
+                .then(response => response.json())
+                .then(data => {
+                    //Use data only on testimonies
+                    const testimonies = data.testimonies || [];
+                    const testimonyOutput = document.querySelector('.testimony-output');
+
+
+                    testimonies.forEach(testimonies => {
+                        const testimonyCard = document.createElement('div');
+                        testimonyCard.className = 'testimony-card';
+                        testimonyCard.innerHTML = `
+                                <h3>${testimonies.name}</h3>
+                                <p class="story"><q><i>${testimonies.story}</i></q></p>
+                                <p class="shadow">${testimonies.year}, ${testimonies.other}</p>
+                                <p class="end shadow">${testimonies.date}</p>
+                        `;
+                        testimonyOutput.appendChild(testimonyCard);
+                    });
+                })
+                .catch(error => console.error('Error fetching data:', error));
+            </script>
+        </div>
+        <div class="section">
+            <div class="cover">
+            <h2 class="subsection">News and Events</h2>
+            <p>Keep up to date with how the organization is carrying out its mission in school and beyond the campus as well.</p>
+            <div class="news-container">
+                <div class="main-news news">
+
+                </div>
+                <script>
+                    fetch('database/data.json')
+                    .then(response => response.json())
+                    .then(data => {
+                        //Use data from news and events
+                        const programUpdates = data.specialEvents || [];
+                        const programOutput = document.querySelector('.main-news');
+
+                        programUpdates.forEach(programUpdates => {
+                            const programCard = document.createElement('div');
+                            programCard.className = "program-card";
+                            programCard.innerHTML = `
+                            <a href = "page/program.html#events" class="news-nothing">
+                                <div class="left-element">
+                                    <img src = "${programUpdates.poster}" class="main-poster" />
+                                </div>
+                                <div class="right-element">
+                                    <h3>${programUpdates.title}</h3>
+                                    <p>${programUpdates.description}</p>
+                                    <p><a download href="${programUpdates.doc}" class="btn">Download Program Here</a>
+                                    <ul>
+                                        <li class="shadow">${programUpdates.venue}</li>
+                                        <li class="shadow">${programUpdates.date}</li>
+                                    </ul>
+                                </div>
+                            </a>
+                            `;
+                            programOutput.appendChild(programCard);
+                        });
+                    })
+                    .catch(error => console.error('Error fetching data:', error));
+                </script>
+                <div class="side-news news">
+                    
+                </div>
+                <script>
+                    fetch('database/data.json')
+                    .then(response => response.json())
+                    .then(data => {
+                        const weeklyNews = data.weeklyNews;
+                        const newsOutput = document.querySelector('.side-news');
+
+                        weeklyNews.forEach(weeklyNews => {
+                            const newsCard = document.createElement('div');
+                            newsCard.className = 'news-card clear';
+                            newsCard.innerHTML = `
+                            <a href="page/program.html#weeklyPrograms" class="nothing">
+                                <div class="news-left">
+                                    <img src = "${weeklyNews.poster}" class="poster" />
+                                </div>
+                                <div class="news-right">
+                                    <h3>${weeklyNews.title}</h3>
+                                    <p>${weeklyNews.description}</p>
+                                    <ul>
+                                        <li class="shadow">${weeklyNews.venue}</li>
+                                        <li class="shadow">${weeklyNews.date}</li>
+                                    </ul>
+                                </div>
+                            </a>
+                            `;
+
+                            newsOutput.appendChild(newsCard);
+                        });
+                    })
+
+                    .catch(error => console.error("Error fetching data:", error))
+                </script>
+            </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-section">
+            <div class="footer-container">
+                <div class="cards">
+                    <h4>Contact Us</h4>
+                    <p>Want to reach out to us and meybe we connect to know more about what we do in PNG UOT campus</p>
+                    <img src="asset/media/pic/png-tscf-logo.jpg" class="PNGTSCFlogo">
+                    <p>P.O Box Private Mail Bag <br />
+                    Morobe 411, Lae Papua New Guinea
+                    </p>
+                </div>
+                <div class="cards">
+                    <h4>Visit Us</h4>
+                    <p>Visit us on variour platform to find out more about our mission.</p>
+                    <ul>
+                        <li><a href="#"><i class="fab fa-youtube footer-icon"></i>YouTube Channel</a></li>
+                        <li><a href="#"><i class="fab fa-linkedin footer-icon"></i>LinkedIn Profile</a></li>
+                        <li><a href="#"><i class="fab fa-facebook footer-icon"></i>Facebook Page</a></li>
+                        <li><a href="#"><i class="fab fa-instagram footer-icon"></i>Instagram</a></li>
+                    </ul>
+                </div>
+                <div class="cards">
+                    <h4>Connect</h4>
+                    <p>Connect with us through the contacts below.</p>
+                    <ul>
+                        <li><a href="#"><i class="fab fa-whatsapp footer-icon"></i>WhatsApp Group</a></li>
+                        <li><a href="#"><i class="fa fa-envelope footer-icon"></i>Email</a></li>
+                        <li><i class="fa fa-phone footer-icon"></i>12345678</li>
+                        <li class="location"><a href="#"><i class="fa fa-map-marker-alt footer-icon"></i>PNG University of Technology,<br />
+                        Christian Center</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <hr />
+        <div class="ending">
+            <p>PNG Tertiary Students Christian Fellowship, University of Technology, PNG &copy;</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,39 @@
+{
+    "testimonies": [
+        {
+            "name": "John Kennedy",
+            "year": "4th Year",
+            "other":"TSCF Executive",
+            "story": "Joining TSCF has been a transformative experience for me. The fellowship and support from other members have strengthened my faith and helped me navigate the challenges of university life.",
+            "date": "2023-10-01"
+        },
+        {
+            "name": "Mary Johnason",
+            "year": "3rd Year",
+            "other":"TSCF Member",
+            "story": "Through TSCF, I have found a community that truly cares about my spiritual growth. The Bible studies and prayer meetings have deepened my understanding of God's word and His plan for my life.",
+            "date": "2023-10-01"
+        },
+        {
+            "name": "Sarah Larason",
+            "year": "Post Graduate",
+            "other":"TSCF Executive",
+            "story": "Being part of TSCF has given me the opportunity to serve and lead. I've grown so much as a person and as a Christian, and I'm grateful for the friendships I've made along the way.",
+            "date": "2023-10-01"
+        },
+        {
+            "name": "Peter Barrett",
+            "year": "1st Year",
+            "other":"TSCF Member",
+            "story": "TSCF has been a beacon of light in my university journey. The love and support from the group have helped me stay focused on my faith and my goals.",
+            "date": "2023-10-01"
+        },
+        {
+            "name": "David Bim",
+            "year": "2nd Year",
+            "other":"TSCF Executive",
+            "story": "I came to university feeling lost, but TSCF welcomed me with open arms. Through their mentorship and fellowship, I've found a sense of purpose and belonging",
+            "date": "2023-10-01"
+        }
+    ]
+}

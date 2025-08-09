@@ -1,0 +1,36 @@
+{
+    "specialEvents":[
+        {
+            "poster": "asset/program/first-years.jpg",
+            "title": "First Years Night (Special Events)",
+            "description": "Every year the UOT TSCF celebrates the <q><b>First years night</b></q> here in Unitech. <br />Come, join us as we celebrate the welcoming of our freshmen of this year 2025 to help in moving the work of God in the campus to stand hand in hands in God's ministry.<br /> Download the program paper right here and click the poster to download it as well. <br />",
+            "venue": "Christian Center, Unitech",
+            "date": "2023-10-05",
+            "doc": "../asset/program/doc/one.pdf"
+        }
+        
+    ],
+    "weeklyNews": [
+        {   
+            "poster": "asset/program/prayer.jpg",
+            "title": "Wednesday Prayer Night",
+            "description": "Join us every Wednesday as we bring all our worries unto the alter of God",
+            "venue": "Christian Center, Unitech",
+            "date": "2023-10-05"
+        },
+        {
+            "poster": "asset/program/friday.jpg",
+            "title": "Weekly Bible Study",
+            "description": "Join us every Thursday for an in-depth study of the Bible.",
+            "venue": "Christian Center, Unitech",
+            "date": "2023-10-05"
+        },
+        {
+            "poster": "asset/program/saturday.jpg",
+            "title": "Saturday Night Fellowship",
+            "description": "Join us every Thursday for an in-depth study of the Bible.",
+            "venue": "Christian Center, Unitech",
+            "date": "2023-10-05"
+        }
+    ]
+}

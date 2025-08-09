@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Mister Technology" />
+    <link rel="stylesheet" href="/style/main.css" />
+    <link rel="icon" href="" />
+    <link rel="stylesheet" href="/asset/icon/css/all.min.css" /> 
+    <title>PNG UOT</title>
+</head>
+<body id="home">
+    <script src="/asset/icon/js/all.min.js"></script>
+    <header>
+        <div class="logo-head">
+            <img src="/asset/media/pic/uot-logo.png" alt="unitech-logo.png" class="uot-logo"/>
+            <div class="heading">
+                <h1>PNG UOT TSCF Students in Campus</h1>
+                <p class="shadow-text"><q>Students Reaching Out to Students</q></p>
+            </div>
+            <img src="/asset/media/pic/png-tscf-logo.jpg" alt="png-tscf-logo.png" class="PNGTSCFlogo"/>
+        </div>
+    </header>
+    <nav class="navbar">
+        <div class="covering" id="cover"></div>
+        <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+        </div>
+        <ul class="nav-list" id="navLinks">
+            <li class="close" id="closeBtn">&times;</li>
+            <li><a href="/index.html" class="navlinks">Home</a></li>
+            <li><a href="about.html" class="navlinks">About</a></li>
+            <li><a href="program.html" class="navlinks">Program Updates</a></li>
+            <li><a href="news.html" class="navlinks">News and Announcements</a></li>
+            <li><a href="#" class="navlinks">Members</a></li>
+        </ul>
+        <script>
+            const hamburger = document.querySelector('.hamburger');
+            const navLinks = document.querySelector('.nav-list');
+            const closeBtn = document.querySelector('.close');
+            const cover = document.querySelector('.covering');
+
+
+            hamburger.addEventListener ('click', ()=>{
+                navLinks.classList.toggle("active");
+                cover.classList.toggle("active");
+            });
+            closeBtn.addEventListener ('click', ()=> {
+                navLinks.classList.remove('active');
+                cover.classList.remove('active')
+            });
+
+        </script>
+    </nav>
+    <main>
+        <div class="about-hero">
+            <div class="left">
+                <h2 class="title">About PNG UOT TSCF</h2>
+            </div>
+            <div class="right">
+                <p class="space">TSCF exist with a vission to train and breed young generation in the presence of God. We believe that God's presence has the power to prune and bring forth leaders of this nation.</p>
+                <div class="container">
+                    <div class="cards">
+                        <a href="#" class="link-btn">Download Flyer</a>
+                    </div>
+                    <div class="cards">
+                        <a href="#" class="link-btn">Download Semester Program</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section">
+            <div class="cover">
+                <h2 class="subsection">Background</h2>
+            <p>The Tertiary Students Christian Fellowship at Papua New Guinea University of Technology in Lae is a students-led Christian organization that has been active for several decades. While the exact years of its establishment was not documented. The organization has been active for several decades. <br />
+            The grouds activity traces back to early 2000 when a student served as the vice-president indicating that the organization was well established.</p>
+            <video class="about-video" controls loop poster="">
+                <source src="" type="video/mp4" />
+            </video>
+            </div>
+        </div>
+        <div class="section" id="missionVission">
+            <div class="cover">
+                <h2 class="subsection center">Mission and Vision</h2>
+            <p>TSCF was initially founded in 1967 at UPNG and registered formally with Papua New Guinea authorities in 1987. Since then TSCF is widely established in various tertiary institutions in Papua New Guinea including University of Papua New Guinea (UPNG), Papua New Guineea University of Technology (PNG UOT)and University of Goroka (UOG)</p>
+            <div class="container">
+                <div class="card">
+                    <h3>AIM</h3>
+                    <p>UOT TSCF Aims to <b>invest in our leaders of tomorrow</b>, mobilizing Christian students across tertiary institutions to live for Christ and serve their campuses and communities</p>
+                </div>
+                <div class="card">
+                    <h3>MISSION</h3>
+                    <p>To build a godly generation, enabling students who are grounded in Christ to become change agents in their world. This is realised through discipleship, leadership development, campus outreach, and unity across denominations</p>
+                </div>
+                <div class="card">
+                    <h3>VISION</h3>
+                    <p>As the largest national Christian student movement in PNG, TSCF PNG fosters an interdenominational and intercultural fellowship where students deepen their faith and impact their communities for Christ. Its part of a global network through IFES, multiplying its reach across PNG's tertiary institutions.</p>
+                </div>
+            </div>
+            </div>
+        </div>
+        <div class="canvas">
+            <h3 class="subsection">Executive Portfolios</h3>
+            <p>Like all organization, TSCF has executives all made up of student leaders. Every years new executives stretegically placed by God are taking up the roles and continue pursue execellence in God's ministry</p>
+            <div id="executiveOutput" class="executive-output">
+
+            </div>
+            <script>
+                fetch('../database/executives.json')
+                .then(response => response.json())
+                .then(data => {
+                    const executiveProfile = data.executive2025 || [];
+                    const executiveOutput = document.querySelector('.executive-output');
+
+                    executiveProfile.forEach(executiveProfile => {
+                        const executiveCard = document.createElement('div');
+                        executiveCard.className = 'executive-card';
+                        executiveCard.innerHTML = `
+                        <h3>${executiveProfile.post}</h3>
+                        <img src="${executiveProfile.proPic}" class="profile-pic"/>
+                        <h4>${executiveProfile.givenname}</h4>
+                        <p>${executiveProfile.bio}</p>
+                        <ul>
+                            <li class="shadow">${executiveProfile.course}, ${executiveProfile.studing}</li>
+                            <li class="shadow">${executiveProfile.year}</li>
+                        </ul>
+                        `;
+
+                        executiveOutput.appendChild(executiveCard);
+                    });
+                })
+                .catch(error => console.error("Data not loaded: ", error));
+            </script>
+        </div>
+    </main>
+        <footer>
+        <div class="footer-section">
+            <div class="footer-container">
+                <div class="cards">
+                    <h4>Contact Us</h4>
+                    <p>Want to reach out to us and meybe we connect to know more about what we do in PNG UOT campus</p>
+                    <img src="/asset/media/pic/png-tscf-logo.jpg" class="PNGTSCFlogo">
+                    <p>P.O Box Private Mail Bag <br />
+                    Morobe 411, Lae Papua New Guinea
+                    </p>
+                </div>
+                <div class="cards">
+                    <h4>Visit Us</h4>
+                    <p>Visit us on variour platform to find out more about our mission.</p>
+                    <ul>
+                        <li><a href="#"><i class="fab fa-youtube footer-icon"></i>YouTube Channel</a></li>
+                        <li><a href="#"><i class="fab fa-linkedin footer-icon"></i>LinkedIn Profile</a></li>
+                        <li><a href="#"><i class="fab fa-facebook footer-icon"></i>Facebook Page</a></li>
+                        <li><a href="#"><i class="fab fa-instagram footer-icon"></i>Instagram</a></li>
+                    </ul>
+                </div>
+                <div class="cards">
+                    <h4>Connect</h4>
+                    <p>Connect with us through the contacts below.</p>
+                    <ul>
+                        <li><a href="#"><i class="fab fa-whatsapp footer-icon"></i>WhatsApp Group</a></li>
+                        <li><a href="#"><i class="fa fa-envelope footer-icon"></i>Email</a></li>
+                        <li><i class="fa fa-phone footer-icon"></i>12345678</li>
+                        <li class="location"><a href="#"><i class="fa fa-map-marker-alt footer-icon"></i>PNG University of Technology,<br />
+                        Christian Center</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <hr />
+        <div class="ending">
+            <p>PNG Tertiary Students Christian Fellowship, University of Technology, PNG &copy;</p>
+        </div>
+    </footer>
+</body>
+</html>

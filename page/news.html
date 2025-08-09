@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Mister Technology" />
+    <link rel="stylesheet" href="/style/main.css" />
+    <link rel="icon" href="" />
+    <link rel="stylesheet" href="/asset/icon/css/all.min.css" /> 
+    <title>PNG UOT</title>
+</head>
+<body id="home">
+    <script src="/asset/icon/js/all.min.js"></script>
+    <header>
+        <div class="logo-head">
+            <img src="/asset/media/pic/uot-logo.png" alt="unitech-logo.png" class="uot-logo"/>
+            <div class="heading">
+                <h1>PNG UOT TSCF Students in Campus</h1>
+                <p class="shadow-text"><q>Students Reaching Out to Students</q></p>
+            </div>
+            <img src="/asset/media/pic/png-tscf-logo.jpg" alt="png-tscf-logo.png" class="PNGTSCFlogo"/>
+        </div>
+    </header>
+    <nav class="navbar">
+        <div class="covering" id="cover"></div>
+        <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+        </div>
+        <ul class="nav-list" id="navLinks">
+            <li class="close" id="closeBtn">&times;</li>
+            <li><a href="/index.html" class="navlinks">Home</a></li>
+            <li><a href="about.html" class="navlinks">About</a></li>
+            <li><a href="program.html" class="navlinks">Program Updates</a></li>
+            <li><a href="news.html" class="navlinks">News and Announcements</a></li>
+            <li><a href="#" class="navlinks">Members</a></li>
+        </ul>
+        <script>
+            const hamburger = document.querySelector('.hamburger');
+            const navLinks = document.querySelector('.nav-list');
+            const closeBtn = document.querySelector('.close');
+            const cover = document.querySelector('.covering');
+
+
+            hamburger.addEventListener ('click', ()=>{
+                navLinks.classList.toggle("active");
+                cover.classList.toggle("active");
+            });
+            closeBtn.addEventListener ('click', ()=> {
+                navLinks.classList.remove('active');
+                cover.classList.remove('active')
+            });
+
+        </script>
+    </nav>
+    <main>
+        <div class="news-hero">
+            <div class="left">
+                <h2 class="title">News and Events</h2>
+            </div>
+            <div class="right">
+                <p class="space">Discover latest news and events in TSCF. Here we post updates about our ministry and everything we do to change people's lives here in Papua New Guinea.</p>
+                <div class="container">
+                    <div class="cards">
+                        <a href="#" class="link-btn">Read News</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="canvas">
+            <div class="firstNews">
+                
+            </div>
+            <script>
+                fetch('/database/news.json')
+                .then(response => response.json())
+                .then(data => {
+                    const weeklyNews = data.outreachNews || [];
+                    const newsOutput = document.querySelector('.firstNews');
+
+                    weeklyNews.forEach(weeklyNews => {
+                        const newsCard = document.createElement('div');
+                        newsCard.className = 'new-news-card';
+                        newsCard.innerHTML = `
+                        <div class = "poster-section">
+                          <img src="${weeklyNews.post}" />  
+                        </div>
+                        <div class = "news-content">
+                            <h3>${weeklyNews.heading}</h3>
+                            <p>${weeklyNews.message}</p>
+                            <ul>
+                                <li><a href="${weeklyNews.link}">Read More</a></li>
+                                <li>${weeklyNews.by}, ${weeklyNews.name}</li>
+                                <li>${weeklyNews.date}</li>
+                            </ul>
+                        </div>
+                        `;
+
+                        newsOutput.appendChild(newsCard);
+                    });
+                })
+                .catch(error => console.error("Error fetching data:", error))
+            </script>
+            <div class="secondNews">
+
+            </div>
+            <script>
+                fetch('/database/news.json')
+                .then(response => response.json())
+                .then(data => {
+                    const weeklyNews = data.visitationNews || [];
+                    const newsOutput = document.querySelector('.secondNews');
+
+                    weeklyNews.forEach(weeklyNews => {
+                        const newsCard = document.createElement('div');
+                        newsCard.className = 'new-news-card';
+                        newsCard.innerHTML = `
+                        <div class = "news-content">
+                            <h3>${weeklyNews.heading}</h3>
+                            <p>${weeklyNews.message}</p>
+                            <ul>
+                                <li><a href="${weeklyNews.link}">Read More</a></li>
+                                <li>${weeklyNews.by}, ${weeklyNews.name}</li>
+                                <li>${weeklyNews.date}</li>
+                            </ul>
+                            <div class="image-frame">
+                                <div>
+                                    <img src="${weeklyNews.imgOne}" />
+                                </div>
+                                <div>
+                                    <img src="${weeklyNews.imgTwo}" />    
+                                </div>
+                                <div>
+                                    <img src="${weeklyNews.imgThree}" />
+                                </div>
+                                <div>
+                                    <img src="${weeklyNews.imgFour}" />
+                                </div>
+                            </div>
+                        </div>
+                        `;
+
+                        newsOutput.appendChild(newsCard);
+                    });
+                })
+                .catch(error => console.error("Error fetching data:", error))
+            </script>
+            <div class="thirdNews">
+
+            </div>
+            <script>
+                fetch('/database/news.json')
+                .then(response => response.json())
+                .then(data => {
+                    const weeklyNews = data.ministryNews || [];
+                    const newsOutput = document.querySelector('.thirdNews');
+
+                    weeklyNews.forEach(weeklyNews => {
+                        const newsCard = document.createElement('div');
+                        newsCard.className = 'new-news-card';
+                        newsCard.innerHTML = `
+                        <div class = "news-content">
+                            <h3>${weeklyNews.heading}</h3>
+                            <p>${weeklyNews.message}</p>
+                            <ul>
+                                <li><a href="${weeklyNews.link}">Read More</a></li>
+                                <li>${weeklyNews.by}, ${weeklyNews.name}</li>
+                                <li>${weeklyNews.date}</li>
+                            </ul>
+                        </div>
+                        `;
+
+                        newsOutput.appendChild(newsCard);
+                    });
+                })
+                .catch(error => console.error("Error fetching data:", error))
+            </script>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-section">
+            <div class="footer-container">
+                <div class="cards">
+                    <h4>Contact Us</h4>
+                    <p>Want to reach out to us and meybe we connect to know more about what we do in PNG UOT campus</p>
+                    <img src="/asset/media/pic/png-tscf-logo.jpg" class="PNGTSCFlogo">
+                    <p>P.O Box Private Mail Bag <br />
+                    Morobe 411, Lae Papua New Guinea
+                    </p>
+                </div>
+                <div class="cards">
+                    <h4>Visit Us</h4>
+                    <p>Visit us on variour platform to find out more about our mission.</p>
+                    <ul>
+                        <li><a href="#"><i class="fab fa-youtube footer-icon"></i>YouTube Channel</a></li>
+                        <li><a href="#"><i class="fab fa-linkedin footer-icon"></i>LinkedIn Profile</a></li>
+                        <li><a href="#"><i class="fab fa-facebook footer-icon"></i>Facebook Page</a></li>
+                        <li><a href="#"><i class="fab fa-instagram footer-icon"></i>Instagram</a></li>
+                    </ul>
+                </div>
+                <div class="cards">
+                    <h4>Connect</h4>
+                    <p>Connect with us through the contacts below.</p>
+                    <ul>
+                        <li><a href="#"><i class="fab fa-whatsapp footer-icon"></i>WhatsApp Group</a></li>
+                        <li><a href="#"><i class="fa fa-envelope footer-icon"></i>Email</a></li>
+                        <li><i class="fa fa-phone footer-icon"></i>12345678</li>
+                        <li class="location"><a href="#"><i class="fa fa-map-marker-alt footer-icon"></i>PNG University of Technology,<br />
+                        Christian Center</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <hr />
+        <div class="ending">
+            <p>PNG Tertiary Students Christian Fellowship, University of Technology, PNG &copy;</p>
+        </div>
+    </footer>
+</body>
+</html>

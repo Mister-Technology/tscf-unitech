@@ -1,0 +1,45 @@
+{
+    "weeklyUpdates":
+    [
+        {
+            "poster": "/asset/program/prayer.jpg",
+            "title": "Prayer Night",
+            "description": "This Wednesday we will be having our Prayer Night as usual at 10:00PM . The topic for the night is “Revive Us Again”, and we’ll be focusing on personal revival and intercession for our campuses and the nation. Come and let us seek God together, lifting our voices in unity and faith. Don’t come alone — invite a friend and let’s press in for a powerful move of the Holy Spirit.",
+            "venue": "Christian Center, Unitech",
+            "date": "2023-10-05"
+        },
+        {
+            "poster": "/asset/program/friday.jpg",
+            "title": "Friday Outreach",
+            "description": "This Friday afternoon we will be having our Outreach Program as usual, starting at 6:00 PM. The theme for this week is “Reaching the Lost with Love”, and we’ll be heading out to share the Gospel, pray for people, and impact lives in our community. Come and let us be the hands and feet of Jesus — bold, loving, and unashamed of the Good News. Don’t miss this opportunity to serve and shine! ",
+            "venue": "UOT School Gate, Unitech",
+            "date": "2023-10-05"
+        },
+        {
+            "poster": "/asset/program/saturday.jpg",
+            "title": "Saturday Main Fellowship",
+            "description": "This Saturday night we will be having our main program starting at 7:00 PM. The theme for the night is “The Power of a Surrendered Life”, and we’ll be joined by the man of God, Ps. John Nathaniel, who will be ministering the Word. Come and let us gather in expectation for a night of worship, the Word, and a powerful move of the Holy Spirit. Bring a friend, come early, and prepare your heart — this is a night you don’t want to miss!",
+            "venue": "Christian Center, Unitech",
+            "date": "2023-10-05"
+        }
+    ],
+    "featuredPrograms":
+    [
+        {
+        "poster": "/asset/program/first-years.jpg",
+        "title": "First Years Night (Special Events)",
+        "description": "This Saturday night, join us for a special First Years Night program starting at 7:00 PM. It’s a dedicated time to warmly welcome all new students into our fellowship and celebrate the beginning of their spiritual journey. Expect inspiring worship, encouraging testimonies, and a chance to connect with fellow members. Come along to support the first years and be part of this vibrant night of community and growth. Don’t miss out!",
+        "venue": "Christian Center, Unitech",
+        "date": "2023-10-05",
+        "programPaper": "../asset/program/doc/one.pdf"
+        },
+        {
+        "poster": "/asset/program/graduants-night.jpg",
+        "title": "Graduants Night",
+        "description": "This Saturday night, we will celebrate Graduants Night starting at 7:00 PM. It’s a special evening to honor and appreciate our graduating members for their hard work, faithfulness, and the journey they’ve completed. Join us for an inspiring night filled with worship, testimonies, and words of encouragement as we send them off with blessings for the next chapter in their lives. Come and be part of this memorable celebration! ",
+        "venue": "Christian Center, Unitech",
+        "date": "2023-10-05",
+        "programPaper": "../asset/program/doc/one.pdf"
+        }
+    ]
+}

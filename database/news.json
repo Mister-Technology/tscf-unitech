@@ -1,0 +1,37 @@
+{
+    "outreachNews": [
+        {
+            "heading":"TSCF Prepares for Major Outreach Mission in Madang Province",
+            "post":"/asset/program/major-fundraising.jpg",
+            "message":"The Tertiary Students Christian Fellowship (TSCF) is gearing up for a powerful outreach program set to take place in Madang Province this month. With a mission rooted in faith and compassion, the team of students from various tertiary institutions across the country will travel to Madang to share the message of hope, love, and salvation. The outreach, which will include open-air evangelism, school visits, hospital ministries, and community engagement, is part of TSCF's ongoing efforts to impact lives spiritually and bring transformation through the Gospel of Jesus Christ.<br />This spiritual initiative is expected to attract hundreds of locals, as the team boldly steps out to preach and pray for individuals and families in the region. The students, driven by a deep passion for soul-winning, believe that this outreach will not only touch hearts but also strengthen the church and community in Madang. TSCF leaders are calling on supporters across the country to join them in prayer as they move forward with the mission, aiming to make an eternal impact in the lives of those they encounter.",
+            "by": "Outreach Coordinator 2025",
+            "name":"Edwin Manda",
+            "date":"2023-10-01",
+            "link":"www.facebook.com/TSCF-unitech"
+        }
+    ],
+    "visitationNews": [
+        {
+            "heading":"TSCF Visits Buimo Prison with Message of Hope and Restoration",
+            "message":"As part of its spiritual outreach program, the Tertiary Students Christian Fellowship (TSCF) conducted a powerful visitation to Buimo Prison in Lae, Morobe Province. The visit brought together passionate student believers determined to share God’s love with inmates through praise, worship, the preaching of the Gospel, and personal testimonies. Many prisoners were deeply moved as the students ministered with compassion, reminding them that no one is beyond redemption and that true freedom begins in the heart.<br />The atmosphere inside the prison was one of healing and reflection, as the TSCF team prayed for inmates, listened to their stories, and offered words of encouragement. Several inmates expressed their gratitude, saying they felt seen, heard, and spiritually uplifted. The visit reflects TSCF’s mission to reach all corners of society with the message of Christ, including those behind bars. Leaders have confirmed this will not be a one-time event but part of an ongoing commitment to prison ministry and community transformation.",
+            "by": "Special Events Coordinator 2025",
+            "name":"Joseph Peng",
+            "date":"2023-10-01",
+            "link":"www.facebook.com/TSCF-unitech",
+            "imgOne": "../asset/news-and-events/ministry-news/one.jpg",
+            "imgTwo": "../asset/news-and-events/ministry-news/two.jpg",
+            "imgThree": "../asset/news-and-events/ministry-news/three.jpg",
+            "imgFour": "../asset/news-and-events/ministry-news/four.jpg"
+        }
+    ],
+    "ministryNews": [
+        {
+            "heading":"TSCF Changed My Life – I Found Purpose, Freedom, and a New Beginning (Testimony from a member)",
+            "message":"I was lost — trapped in a cycle of emptiness, pretending everything was fine on the outside while struggling inside. I had no direction, no peace, and honestly, no reason to wake up with joy. But everything changed the day I walked into a TSCF fellowship gathering. I didn’t know it then, but that was the beginning of a new chapter in my life. The worship, the Word, and the love I felt from the brothers and sisters was something I’d never experienced before. That night, I gave my life to Christ, and it’s a decision I will never regret.<br />Since then, my life has been completely transformed. I’ve found true purpose, confidence, and a deep relationship with God. TSCF didn’t just give me a place to belong — it gave me a mission to live for. I’ve grown in prayer, learned to serve others, and found strength to overcome the struggles I once thought would destroy me. Through TSCF, I discovered that God can turn even the most broken life into a powerful testimony. I am no longer who I used to be — I am a new creation.",
+            "by": "Outreach Coordinator 2025",
+            "name":"Edwin Manda",
+            "date":"2023-10-01",
+            "link":"www.facebook.com/TSCF-unitech"
+        }
+    ]
+}

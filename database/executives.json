@@ -1,0 +1,112 @@
+{
+    "executive2025": [
+        {
+            "givenname": "John Smith",
+            "post":"President",
+            "proPic": "../asset/profile/president.jpg",
+            "course": "Bachelor of Information Technology",
+            "bio": "This is a test message to see if the testimonies are working correctly.",
+            "studing": "3rd Year",
+            "year": "2025"
+        },
+        {
+            "givenname": "Ezekiel Jason",
+            "post":"Vice President",
+            "proPic": "../asset/profile/vice-president.jpg",
+            "course": "Bachelor of Information Technology",
+            "bio": "This is a test message to see if the testimonies are working correctly.",
+            "studing": "3rd Year",
+            "year": "2025"
+        },
+        {
+            "givenname": "Larry Michael",
+            "post":"Secretary",
+            "proPic": "../asset/profile/secretary.jpg",
+            "course": "Bachelor of Information Technology",
+            "bio": "This is a test message to see if the testimonies are working correctly.",
+            "studing": "3rd Year",
+            "year": "2025"
+        },
+        {
+            "givenname": "Ivan Samson",
+            "post":"Music Director",
+            "proPic": "../asset/profile/music-director.jpg",
+            "course": "Bachelor of Information Technology",
+            "bio": "This is a test message to see if the testimonies are working correctly.",
+            "studing": "3rd Year",
+            "year": "2025"
+        },
+        {
+            "givenname": "Matty Manda",
+            "post":"Prayer Coordinator",
+            "proPic": "../asset/profile/prayer-coordinator.jpg",
+            "course": "Bachelor of Information Technology",
+            "bio": "This is a test message to see if the testimonies are working correctly.",
+            "studing": "3rd Year",
+            "year": "2025"
+        },
+        {
+            "givenname": "John Smith",
+            "post":"Publication Officer",
+            "proPic": "../asset/profile/publication-director.jpg",
+            "course": "Bachelor of Information Technology",
+            "bio": "This is a test message to see if the testimonies are working correctly.",
+            "studing": "3rd Year",
+            "year": "2025"
+        },
+        {
+            "givenname": "Elijah Peter",
+            "post":"Special Events Director",
+            "proPic": "../asset/profile/special-events-director.jpg",
+            "course": "Bachelor of Information Technology",
+            "bio": "This is a test message to see if the testimonies are working correctly.",
+            "studing": "3rd Year",
+            "year": "2025"
+        },
+        {
+            "givenname": "Tracy Lee",
+            "post":"Transport Coordinator",
+            "proPic": "../asset/profile/transport-coordinator.jpg",
+            "course": "Bachelor of Information Technology",
+            "bio": "This is a test message to see if the testimonies are working correctly.",
+            "studing": "3rd Year",
+            "year": "2025"
+        },
+        {
+            "givenname": "Anna Stone",
+            "post":"Treasurer",
+            "proPic": "../asset/profile/treasurer.jpg",
+            "course": "Bachelor of Information Technology",
+            "bio": "This is a test message to see if the testimonies are working correctly.",
+            "studing": "3rd Year",
+            "year": "2025"
+        },
+        {
+            "givenname": "Jonathan Edwards",
+            "post":"Outreach Director",
+            "proPic": "../asset/profile/outreach-director.jpg",
+            "course": "Bachelor of Information Technology",
+            "bio": "This is a test message to see if the testimonies are working correctly.",
+            "studing": "3rd Year",
+            "year": "2025"
+        },
+        {
+            "givenname": "Elijah Peter",
+            "post":"CLWF President",
+            "proPic": "../asset/profile/clwf-president.jpg",
+            "course": "Bachelor of Information Technology",
+            "bio": "This is a test message to see if the testimonies are working correctly.",
+            "studing": "3rd Year",
+            "year": "2025"
+        },
+        {
+            "givenname": "Mattew Betta",
+            "post":"CLWF Vice President",
+            "proPic": "../asset/profile/clwf-vice.jpg",
+            "course": "Bachelor of Information Technology",
+            "bio": "This is a test message to see if the testimonies are working correctly.",
+            "studing": "3rd Year",
+            "year": "2025"
+        }
+    ]
+}
